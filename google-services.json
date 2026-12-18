@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760625708939",
+    "project_id": "medibook-35700",
+    "storage_bucket": "medibook-35700.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760625708939:android:9f4a493a8b6dc591d2b98e",
+        "android_client_info": {
+          "package_name": "MediBook.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-_PG25_Pyxi79C8dQxVwSVPQWvpNVFkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
